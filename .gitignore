@@ -1,0 +1,12 @@
+# Stores the WandB API key
+.env
+
+# Weights & Biases run data
+wandb/
+
+# Python noise
+__pycache__/
+*.pyc
+
+# Extra OS stuff
+.DS_Store
